@@ -4,13 +4,20 @@ const path = require("path");
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-// Serve static files from the "public" folder
+// 1) Static files (CSS/images/JS) still come from /public
 app.use(express.static(path.join(__dirname, "public")));
 
-// Load homepage
-app.get("/", (req, res) => {
-  res.sendFile(path.join(__dirname, "public", "index.html"));
-});
+// 2) View engine setup (HBS)
+app.set("views", path.join(__dirname, "app_server", "views"));
+app.set("view engine", "hbs");
+
+// 3) Register partials folder (optional but recommended)
+const hbs = require("hbs");
+hbs.registerPartials(path.join(__dirname, "app_server", "views", "partials"));
+
+// 4) Routes
+const routes = require("./app_server/routes/index");
+app.use("/", routes);
 
 app.listen(PORT, () => {
   console.log(`Server running at http://localhost:${PORT}`);

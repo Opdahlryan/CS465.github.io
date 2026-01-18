@@ -1,0 +1,15 @@
+<header>
+  <div>
+    <a href="/"><img src="/images/logo.png" alt="Travlr Getaways" /></a>
+  </div>
+
+  <nav>
+    <a href="/" {{#if (eq page "home")}}class="active"{{/if}}>HOME</a>
+    <a href="/travel" {{#if (eq page "travel")}}class="active"{{/if}}>TRAVEL</a>
+    <a href="/rooms" {{#if (eq page "rooms")}}class="active"{{/if}}>ROOMS</a>
+    <a href="/meals" {{#if (eq page "meals")}}class="active"{{/if}}>MEALS</a>
+    <a href="/news" {{#if (eq page "news")}}class="active"{{/if}}>NEWS</a>
+    <a href="/about" {{#if (eq page "about")}}class="active"{{/if}}>ABOUT</a>
+    <a href="/contact" {{#if (eq page "contact")}}class="active"{{/if}}>CONTACT</a>
+  </nav>
+</header>
