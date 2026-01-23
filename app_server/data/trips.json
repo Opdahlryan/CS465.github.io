@@ -1,0 +1,26 @@
+[
+  {
+    "code": "SEA01",
+    "name": "Sea Breeze Escape",
+    "length": "7 nights",
+    "price": 1299,
+    "image": "/images/sea-sound.jpg",
+    "description": "Relax by the ocean with stunning sea views and luxury accommodations."
+  },
+  {
+    "code": "MTN02",
+    "name": "Mountain Adventure",
+    "length": "5 nights",
+    "price": 999,
+    "image": "/images/rooms.png",
+    "description": "Explore scenic mountain trails and enjoy cozy lodge stays."
+  },
+  {
+    "code": "ISL03",
+    "name": "Island Getaway",
+    "length": "6 nights",
+    "price": 1499,
+    "image": "/images/dive-site.png",
+    "description": "Experience crystal-clear waters, snorkeling, and island culture."
+  }
+]
