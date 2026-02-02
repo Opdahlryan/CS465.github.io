@@ -1,9 +1,14 @@
+const trips = require("../data/trips.json");
 const home = (req, res) => {
   // updated version above
 };
 
 const travel = (req, res) => {
-  res.render("travel", { title: "Travel", page: "travel" });
+  res.render("travel", {
+    title: "Travel Packages",
+    page: "travel",
+    trips: trips
+  });
 };
 
 const rooms = (req, res) => {

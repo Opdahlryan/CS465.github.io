@@ -1,0 +1,32 @@
+[
+  {
+    "code": "NYC",
+    "name": "New York City Break",
+    "length": "3 nights",
+    "start": "2026-04-01",
+    "resort": "Downtown Hotel",
+    "perPerson": 799,
+    "image": "nyc.jpg",
+    "description": "Experience the excitement of New York City with sightseeing, shopping, and dining."
+  },
+  {
+    "code": "PAR",
+    "name": "Paris Getaway",
+    "length": "5 nights",
+    "start": "2026-05-15",
+    "resort": "Central Paris Hotel",
+    "perPerson": 1299,
+    "image": "paris.jpg",
+    "description": "Enjoy the romance and culture of Paris with guided tours and fine dining."
+  },
+  {
+    "code": "ROM",
+    "name": "Rome Explorer",
+    "length": "4 nights",
+    "start": "2026-06-10",
+    "resort": "Historic Rome Hotel",
+    "perPerson": 1099,
+    "image": "rome.jpg",
+    "description": "Discover ancient history, architecture, and Italian cuisine in Rome."
+  }
+]
