@@ -1,7 +1,8 @@
 const express = require("express");
 const path = require("path");
 
-require("./app_server/models/db");
+// Database connection + models live under app_api (Separation of Concerns)
+require("./app_api/models/db");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -18,11 +19,14 @@ const hbs = require("hbs");
 hbs.registerPartials(path.join(__dirname, "app_server", "views", "partials"));
 
 // 4) Routes
+// MVC routes (site pages)
 const routes = require("./app_server/routes/index");
-const tripsRouter = require("./app_server/routes/trips");
+
+// API routes (top-level API app)
+const apiRoutes = require("./app_api/routes");
 
 app.use("/", routes);
-app.use("/api", tripsRouter);
+app.use("/api", apiRoutes);
 
 app.listen(PORT, () => {
   console.log(`Server running at http://localhost:${PORT}`);

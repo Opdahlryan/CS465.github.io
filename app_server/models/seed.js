@@ -1,6 +1,6 @@
 const mongoose = require("mongoose");
 const fs = require("fs");
-require("./db"); // connects to MongoDB and registers Trip model
+require("../../app_api/models/db"); // connects to MongoDB and registers Trip model
 
 const Trip = mongoose.model("Trip");
 
