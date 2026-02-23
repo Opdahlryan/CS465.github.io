@@ -3,10 +3,13 @@ const router = express.Router();
 
 const ctrlTrips = require("../controllers/trips");
 
-// GET /api/trips
+// /api/trips
 router.get("/", ctrlTrips.tripsList);
+router.post("/", ctrlTrips.tripsAddTrip);
 
-// GET /api/trips/:tripCode
+// /api/trips/:tripCode
 router.get("/:tripCode", ctrlTrips.tripsReadOne);
+router.put("/:tripCode", ctrlTrips.tripsUpdateTrip);
+router.delete("/:tripCode", ctrlTrips.tripsDeleteTrip);
 
 module.exports = router;

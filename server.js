@@ -1,11 +1,15 @@
 const express = require("express");
 const path = require("path");
+const cors = require("cors");
 
 // Database connection + models live under app_api (Separation of Concerns)
 require("./app_api/models/db");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
+
+app.use(express.json());
+app.use(cors());
 
 // 1) Static files (CSS/images/JS) still come from /public
 app.use(express.static(path.join(__dirname, "public")));
